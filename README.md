@@ -182,9 +182,9 @@ const johnLemar = {
 ## 🔔 Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-1. 🔒 Closed issue [#8](https://github.com/LAFINA-AI/LAFINA/issues/8) in [LAFINA-AI/LAFINA](https://github.com/LAFINA-AI/LAFINA)
-2. 🔒 Closed issue [#36](https://github.com/LAFINA-AI/LAFINA/issues/36) in [LAFINA-AI/LAFINA](https://github.com/LAFINA-AI/LAFINA)
-3. 🔒 Closed issue [#35](https://github.com/LAFINA-AI/LAFINA/issues/35) in [LAFINA-AI/LAFINA](https://github.com/LAFINA-AI/LAFINA)
+1. 🗣 Commented on [#16](https://github.com/CyberSphinxxx/Cisco-Packet-Tracer-Labs/pull/16#issuecomment-7507384161) in [CyberSphinxxx/Cisco-Packet-Tracer-Labs](https://github.com/CyberSphinxxx/Cisco-Packet-Tracer-Labs)
+2. 🔒 Closed issue [#8](https://github.com/LAFINA-AI/LAFINA/issues/8) in [LAFINA-AI/LAFINA](https://github.com/LAFINA-AI/LAFINA)
+3. 🔒 Closed issue [#36](https://github.com/LAFINA-AI/LAFINA/issues/36) in [LAFINA-AI/LAFINA](https://github.com/LAFINA-AI/LAFINA)
 <!--END_SECTION:activity-->
 
 ---
