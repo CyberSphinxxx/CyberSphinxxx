@@ -39,12 +39,40 @@ I turned my networking labs into [NetWaypoint](https://netwaypoint.com) so anyon
 
 ## Technologies
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,python,java,cpp,php,lua&theme=dark" alt="TypeScript, JavaScript, Python, Java, C++, PHP, Lua" width="360"><br>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,astro,vite,tailwind,html,css&theme=dark" alt="React, Next.js, Astro, Vite, Tailwind CSS, HTML, CSS" width="360"><br>
-  <img src="https://skillicons.dev/icons?i=nodejs,django,laravel,firebase,supabase,postgres,sqlite&theme=dark" alt="Node.js, Django, Laravel, Firebase, Supabase, PostgreSQL, SQLite" width="360"><br>
-  <img src="https://skillicons.dev/icons?i=git,docker,linux,androidstudio,robloxstudio,godot,blender&theme=dark" alt="Git, Docker, Linux, Android Studio, Roblox Studio, Godot, Blender" width="360">
-</p>
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <strong>Languages</strong><br><br>
+      <picture>
+        <source media="(max-width: 650px)" srcset="https://skillicons.dev/icons?i=ts,js,python,java,cpp,php,lua&theme=dark&perline=4">
+        <img src="https://skillicons.dev/icons?i=ts,js,python,java,cpp,php,lua&theme=dark" alt="TypeScript, JavaScript, Python, Java, C++, PHP, Lua" width="350">
+      </picture>
+    </td>
+    <td align="center" width="50%">
+      <strong>Web development</strong><br><br>
+      <picture>
+        <source media="(max-width: 650px)" srcset="https://skillicons.dev/icons?i=react,nextjs,astro,vite,tailwind,html,css&theme=dark&perline=4">
+        <img src="https://skillicons.dev/icons?i=react,nextjs,astro,vite,tailwind,html,css&theme=dark" alt="React, Next.js, Astro, Vite, Tailwind CSS, HTML, CSS" width="350">
+      </picture>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <strong>Backend &amp; data</strong><br><br>
+      <picture>
+        <source media="(max-width: 650px)" srcset="https://skillicons.dev/icons?i=nodejs,django,laravel,firebase,supabase,postgres,sqlite&theme=dark&perline=4">
+        <img src="https://skillicons.dev/icons?i=nodejs,django,laravel,firebase,supabase,postgres,sqlite&theme=dark" alt="Node.js, Django, Laravel, Firebase, Supabase, PostgreSQL, SQLite" width="350">
+      </picture>
+    </td>
+    <td align="center" width="50%">
+      <strong>Tools &amp; game development</strong><br><br>
+      <picture>
+        <source media="(max-width: 650px)" srcset="https://skillicons.dev/icons?i=git,docker,linux,androidstudio,robloxstudio,godot,blender&theme=dark&perline=4">
+        <img src="https://skillicons.dev/icons?i=git,docker,linux,androidstudio,robloxstudio,godot,blender&theme=dark" alt="Git, Docker, Linux, Android Studio, Roblox Studio, Godot, Blender" width="350">
+      </picture>
+    </td>
+  </tr>
+</table>
 
 ## 🏆 GitHub Achievements
 
