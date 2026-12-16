@@ -10,7 +10,9 @@
 
 ### Hey, I'm John Lemar Gonzales.
 
-I'm a BSIT student at **USTP Cagayan de Oro**. I build web and Android apps, make games, and lead **PROGVAR**, our student programming group.
+I'm a BSIT student at **USTP Cagayan de Oro**. I build web and Android apps and make games.
+
+I serve as **Department of Technology Head** at **The SITE** (Society of Information Technology Enthusiasts) and lead **PROGVAR**, our student programming group.
 
 I turned my networking labs into [NetWaypoint](https://netwaypoint.com) so anyone can practice with them. These days I'm working on **LAFINA**, our offline-first Android assistant for students.
 
@@ -87,4 +89,4 @@ I turned my networking labs into [NetWaypoint](https://netwaypoint.com) so anyon
   <a href="https://ko-fi.com/johnlemargonzales"><img src="https://img.shields.io/badge/Buy_me_a_coffee-a04462?style=for-the-badge&logo=kofi&logoColor=white" alt="Buy me a coffee"></a>
 </p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" alt="">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:754477,100:30468e&height=120&section=footer" alt="">
