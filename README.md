@@ -1,36 +1,69 @@
 <img src="./cdo-dusk.svg" width="100%" alt="Lemar · A pixel-art sunset over the river in Cagayan de Oro, Philippines">
 
-### Hi, I'm John Lemar Gonzales.
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=cybersphinxxx&label=Profile%20views&color=7556a8&style=flat-square" alt="Profile views">
+  <a href="https://github.com/CyberSphinxxx?tab=followers"><img src="https://img.shields.io/github/followers/CyberSphinxxx?label=Followers&style=flat-square&color=cf6784" alt="Followers"></a>
+  <a href="https://github.com/CyberSphinxxx?tab=repositories"><img src="https://img.shields.io/github/stars/CyberSphinxxx?label=Stars&style=flat-square&color=ea9955" alt="Total stars"></a>
+</p>
 
-I'm a BSIT student at USTP in Cagayan de Oro. I build web and Android apps, and I lead PROGVAR, our student programming group.
+<img align="right" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" alt="Animated developer at a desk" width="29%">
 
-Most of my projects start with something I want to use myself. I wanted a way to revisit my networking classes, so I turned my Packet Tracer files into **[NetWaypoint](https://netwaypoint.com)**. Now anyone can open a lab, try it from scratch, and compare their setup with mine.
+### Hey, I'm John Lemar Gonzales.
 
-[LinkedIn](https://linkedin.com/in/john-lemar-gonzales-28011b28b/) · [Email](mailto:johnlemargonzales@gmail.com) · [Résumé](https://drive.google.com/file/d/1mGCkLMhAFvFN-etnsAwh3DTWVv7sFSXz/view?usp=sharing) · [Discord](https://discord.gg/74jFFFgjNT)
+I'm a BSIT student at **USTP Cagayan de Oro**. I build web and Android apps, make games, and lead **PROGVAR**, our student programming group.
 
-### Things I've built
+I turned my networking labs into [NetWaypoint](https://netwaypoint.com) so anyone can practice with them. These days I'm working on **LAFINA**, our offline-first Android assistant for students.
 
-**[NetWaypoint](https://netwaypoint.com)** · [Source](https://github.com/CyberSphinxxx/Cisco-Packet-Tracer-Labs)  
-Practice subnetting, troubleshoot a broken network, or work through a Packet Tracer lab.
+<br clear="right">
 
-**[ShopScout CDO](https://github.com/CyberSphinxxx/ShopScout-CDO)**  
-A map of local shops in my hometown, built with Leaflet and OpenStreetMap.
-
-**[Infinity Sweeper](https://github.com/CyberSphinxxx/Infinity-Sweeper)**  
-My take on Minesweeper. Pick a board size, change the theme, and see how high you can climb on the leaderboard.
-
-### On my desk
-
-I'm working on **LAFINA**, our capstone project. It's an Android assistant that helps students keep track of classes, tasks, and reminders even when they're offline. I use **React Native**, **TypeScript**, and **SQLite** for the app, with **Kotlin** for Android alarms.
-
-<details>
-<summary>GitHub activity &amp; contribution snake</summary>
-
-<picture>
+<p align="center">
+  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CyberSphinxxx/CyberSphinxxx/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CyberSphinxxx/CyberSphinxxx/output/github-contribution-grid-snake.svg" />
     <img alt="github-snake" src="https://raw.githubusercontent.com/CyberSphinxxx/CyberSphinxxx/output/github-contribution-grid-snake-dark.svg" />
   </picture>
+</p>
+
+## Connect with me
+
+<p align="center">
+  <a href="https://linkedin.com/in/john-lemar-gonzales-28011b28b/"><img src="https://img.shields.io/badge/LinkedIn-205c96?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://twitter.com/Cyber_Sphinx_x"><img src="https://img.shields.io/badge/X-242339?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
+  <a href="https://www.facebook.com/johnlemgonzales"><img src="https://img.shields.io/badge/Facebook-3455a4?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"></a>
+  <a href="https://discord.gg/74jFFFgjNT"><img src="https://img.shields.io/badge/Discord-6251b5?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
+  <a href="mailto:johnlemargonzales@gmail.com"><img src="https://img.shields.io/badge/Email-a04462?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://drive.google.com/file/d/1mGCkLMhAFvFN-etnsAwh3DTWVv7sFSXz/view?usp=sharing"><img src="https://img.shields.io/badge/Resume-7d457b?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume"></a>
+</p>
+
+## Technologies
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,python,java,cpp,php,lua&theme=dark" alt="TypeScript, JavaScript, Python, Java, C++, PHP, Lua" width="360"><br>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,astro,vite,tailwind,html,css&theme=dark" alt="React, Next.js, Astro, Vite, Tailwind CSS, HTML, CSS" width="360"><br>
+  <img src="https://skillicons.dev/icons?i=nodejs,django,laravel,firebase,supabase,postgres,sqlite&theme=dark" alt="Node.js, Django, Laravel, Firebase, Supabase, PostgreSQL, SQLite" width="360"><br>
+  <img src="https://skillicons.dev/icons?i=git,docker,linux,androidstudio,robloxstudio,godot,blender&theme=dark" alt="Git, Docker, Linux, Android Studio, Roblox Studio, Godot, Blender" width="360">
+</p>
+
+## Achievements
+
+<p align="center">
+  <a href="https://github.com/CyberSphinxxx?achievement=pull-shark&tab=achievements"><img src="https://github.githubassets.com/assets/pull-shark-silver-0643f87ac9fd.png" alt="Pull Shark ×3" width="19%"></a>
+  <a href="https://github.com/CyberSphinxxx?achievement=public-sponsor&tab=achievements"><img src="https://github.githubassets.com/assets/public-sponsor-default-9fa68986b057.png" alt="Public Sponsor" width="19%"></a>
+  <a href="https://github.com/CyberSphinxxx?achievement=yolo&tab=achievements"><img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" alt="YOLO" width="19%"></a>
+  <a href="https://github.com/CyberSphinxxx?achievement=quickdraw&tab=achievements"><img src="https://github.githubassets.com/assets/quickdraw-default-39c6aec8ff89.png" alt="Quickdraw" width="19%"></a>
+</p>
+
+## GitHub analytics
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=CyberSphinxxx&theme=midnight_purple" alt="Contributions over time" width="100%"><br>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=CyberSphinxxx&theme=midnight_purple" alt="Top languages by repository" width="49%">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=CyberSphinxxx&theme=midnight_purple" alt="Top languages by commit" width="49%"><br>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=CyberSphinxxx&theme=midnight_purple" alt="Commits, pull requests, issues and stars" width="49%">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=CyberSphinxxx&theme=midnight_purple&utcOffset=8" alt="Commits by hour in Philippine time" width="49%">
+</p>
+
+## Recent GitHub activity
 
 <!--START_SECTION:activity-->
 1. 🗣 Commented on [#16](https://github.com/CyberSphinxxx/Cisco-Packet-Tracer-Labs/pull/16#issuecomment-7507384161) in [CyberSphinxxx/Cisco-Packet-Tracer-Labs](https://github.com/CyberSphinxxx/Cisco-Packet-Tracer-Labs)
@@ -38,8 +71,9 @@ I'm working on **LAFINA**, our capstone project. It's an Android assistant that 
 3. 🔒 Closed issue [#36](https://github.com/LAFINA-AI/LAFINA/issues/36) in [LAFINA-AI/LAFINA](https://github.com/LAFINA-AI/LAFINA)
 <!--END_SECTION:activity-->
 
-</details>
-
 ---
 
-[More projects](https://github.com/CyberSphinxxx?tab=repositories) · [Facebook](https://www.facebook.com/johnlemgonzales) · [X](https://twitter.com/Cyber_Sphinx_x) · [Ko-fi](https://ko-fi.com/johnlemargonzales)
+<p align="center">
+  <strong>Support me</strong><br>
+  <a href="https://ko-fi.com/johnlemargonzales"><img src="https://img.shields.io/badge/Buy_me_a_coffee-a04462?style=for-the-badge&logo=kofi&logoColor=white" alt="Buy me a coffee"></a>
+</p>
