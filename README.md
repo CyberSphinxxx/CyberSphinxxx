@@ -3,7 +3,7 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=cybersphinxxx&label=Profile%20views&color=7556a8&style=flat-square" alt="Profile views">
   <a href="https://github.com/CyberSphinxxx?tab=followers"><img src="https://img.shields.io/github/followers/CyberSphinxxx?label=Followers&style=flat-square&color=cf6784" alt="Followers"></a>
-  <a href="https://github.com/CyberSphinxxx?tab=repositories"><img src="https://img.shields.io/github/stars/CyberSphinxxx?label=Stars&style=flat-square&color=ea9955" alt="Total stars"></a>
+  <a href="https://github.com/CyberSphinxxx?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Explore-ea9955?logo=github&style=flat-square&color=ea9955" alt="Explore repositories"></a>
 </p>
 
 <img align="right" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" alt="Animated developer at a desk" width="29%">
