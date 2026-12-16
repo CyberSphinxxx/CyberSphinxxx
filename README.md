@@ -1,9 +1,9 @@
 <img src="./cdo-dusk.svg" width="100%" alt="Lemar · A pixel-art sunset over the river in Cagayan de Oro, Philippines">
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=cybersphinxxx&label=Profile%20views&color=7556a8&style=flat-square" alt="Profile views">
-  <a href="https://github.com/CyberSphinxxx?tab=followers"><img src="https://img.shields.io/github/followers/CyberSphinxxx?label=Followers&style=flat-square&color=cf6784" alt="Followers"></a>
-  <a href="https://github.com/CyberSphinxxx?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Explore-ea9955?logo=github&style=flat-square&color=ea9955" alt="Explore repositories"></a>
+  <img src="https://komarev.com/ghpvc/?username=cybersphinxxx&label=Profile%20views&color=blueviolet&style=for-the-badge" alt="Profile views">
+  <a href="https://github.com/CyberSphinxxx?tab=followers"><img src="https://img.shields.io/github/followers/CyberSphinxxx?label=Followers&style=for-the-badge&color=blueviolet" alt="Followers"></a>
+  <a href="https://github.com/CyberSphinxxx?tab=repositories"><img src="https://img.shields.io/github/stars/CyberSphinxxx?label=Total%20Stars&style=for-the-badge&color=blueviolet" alt="Total stars"></a>
 </p>
 
 <img align="right" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" alt="Animated developer at a desk" width="29%">
@@ -44,7 +44,14 @@ I turned my networking labs into [NetWaypoint](https://netwaypoint.com) so anyon
   <img src="https://skillicons.dev/icons?i=git,docker,linux,androidstudio,robloxstudio,godot,blender&theme=dark" alt="Git, Docker, Linux, Android Studio, Roblox Studio, Godot, Blender" width="360">
 </p>
 
-## Achievements
+## 🏆 GitHub Achievements
+
+<p align="center">
+  <img src="https://github-trophies.vercel.app/?username=cybersphinxxx&theme=onestar&no-frame=true&no-bg=true&column=4&margin-w=15&margin-h=15" width="100%" alt="GitHub trophies for CyberSphinxxx">
+</p>
+
+<details>
+<summary>Official GitHub badges</summary>
 
 <p align="center">
   <a href="https://github.com/CyberSphinxxx?achievement=pull-shark&tab=achievements"><img src="https://github.githubassets.com/assets/pull-shark-silver-0643f87ac9fd.png" alt="Pull Shark ×3" width="19%"></a>
@@ -52,6 +59,8 @@ I turned my networking labs into [NetWaypoint](https://netwaypoint.com) so anyon
   <a href="https://github.com/CyberSphinxxx?achievement=yolo&tab=achievements"><img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" alt="YOLO" width="19%"></a>
   <a href="https://github.com/CyberSphinxxx?achievement=quickdraw&tab=achievements"><img src="https://github.githubassets.com/assets/quickdraw-default-39c6aec8ff89.png" alt="Quickdraw" width="19%"></a>
 </p>
+
+</details>
 
 ## GitHub analytics
 
@@ -77,3 +86,5 @@ I turned my networking labs into [NetWaypoint](https://netwaypoint.com) so anyon
   <strong>Support me</strong><br>
   <a href="https://ko-fi.com/johnlemargonzales"><img src="https://img.shields.io/badge/Buy_me_a_coffee-a04462?style=for-the-badge&logo=kofi&logoColor=white" alt="Buy me a coffee"></a>
 </p>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" alt="">
