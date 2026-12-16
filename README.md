@@ -12,7 +12,7 @@
 
 I'm a BSIT student at **USTP Cagayan de Oro**. I build web and Android apps and make games.
 
-I serve as **Department of Technology Head** at **The SITE** (Society of Information Technology Enthusiasts) and lead **PROGVAR**, our student programming group.
+I serve as **Department of Technology Head** at **The SITE** (Society of Information Technology Enthusiasts). I also lead **PROGVAR**, a USTP student organization of elite IT geeks dedicated to helping fellow IT students.
 
 I turned my networking labs into [NetWaypoint](https://netwaypoint.com) so anyone can practice with them. These days I'm working on **LAFINA**, our offline-first Android assistant for students.
 
