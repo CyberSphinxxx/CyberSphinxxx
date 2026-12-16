@@ -107,9 +107,9 @@ I turned my networking labs into [NetWaypoint](https://netwaypoint.com) so anyon
 ## Recent GitHub activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#16](https://github.com/CyberSphinxxx/Cisco-Packet-Tracer-Labs/pull/16#issuecomment-7507384161) in [CyberSphinxxx/Cisco-Packet-Tracer-Labs](https://github.com/CyberSphinxxx/Cisco-Packet-Tracer-Labs)
-2. 🔒 Closed issue [#8](https://github.com/LAFINA-AI/LAFINA/issues/8) in [LAFINA-AI/LAFINA](https://github.com/LAFINA-AI/LAFINA)
-3. 🔒 Closed issue [#36](https://github.com/LAFINA-AI/LAFINA/issues/36) in [LAFINA-AI/LAFINA](https://github.com/LAFINA-AI/LAFINA)
+1. 🗣 Commented on [#1](https://github.com/CyberSphinxxx/CyberSphinxxx/pull/1#issuecomment-7759331211) in [CyberSphinxxx/CyberSphinxxx](https://github.com/CyberSphinxxx/CyberSphinxxx)
+2. ℹ️ Labeled PR [#1](https://github.com/CyberSphinxxx/CyberSphinxxx/pull/1) in [CyberSphinxxx/CyberSphinxxx](https://github.com/CyberSphinxxx/CyberSphinxxx)
+3. ℹ️ Assigned PR [#1](https://github.com/CyberSphinxxx/CyberSphinxxx/pull/1) in [CyberSphinxxx/CyberSphinxxx](https://github.com/CyberSphinxxx/CyberSphinxxx)
 <!--END_SECTION:activity-->
 
 ---
