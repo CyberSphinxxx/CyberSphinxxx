@@ -12,7 +12,7 @@
 
 I'm a BSIT student at **USTP Cagayan de Oro**. I build web and Android apps and make games.
 
-I serve as **Department of Technology Head** at **The SITE** (Society of Information Technology Enthusiasts). I lead **PROGVAR**, a USTP student organization of elite IT geeks dedicated to helping fellow IT students.
+I serve as **Department of Technology Head** at **The SITE** (Society of Information Technology Enthusiasts). I also lead **PROGVAR**(Programmers' Varsity), a USTP student organization of elite IT geeks dedicated to helping fellow IT students.
 
 I'm also a **Data Science Ambassador** at **GDGoC USTP**.
 
