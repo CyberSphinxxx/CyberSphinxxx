@@ -107,9 +107,9 @@ I turned my networking labs into [NetWaypoint](https://netwaypoint.com) so anyon
 ## Recent GitHub activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#1](https://github.com/CyberSphinxxx/CyberSphinxxx/pull/1#issuecomment-7759331211) in [CyberSphinxxx/CyberSphinxxx](https://github.com/CyberSphinxxx/CyberSphinxxx)
-2. ℹ️ Labeled PR [#1](https://github.com/CyberSphinxxx/CyberSphinxxx/pull/1) in [CyberSphinxxx/CyberSphinxxx](https://github.com/CyberSphinxxx/CyberSphinxxx)
-3. ℹ️ Assigned PR [#1](https://github.com/CyberSphinxxx/CyberSphinxxx/pull/1) in [CyberSphinxxx/CyberSphinxxx](https://github.com/CyberSphinxxx/CyberSphinxxx)
+1. ❌ Closed PR [#17](https://github.com/CyberSphinxxx/Cisco-Packet-Tracer-Labs/pull/17) in [CyberSphinxxx/Cisco-Packet-Tracer-Labs](https://github.com/CyberSphinxxx/Cisco-Packet-Tracer-Labs)
+2. ℹ️ Labeled PR [#17](https://github.com/CyberSphinxxx/Cisco-Packet-Tracer-Labs/pull/17) in [CyberSphinxxx/Cisco-Packet-Tracer-Labs](https://github.com/CyberSphinxxx/Cisco-Packet-Tracer-Labs)
+3. ℹ️ Labeled PR [#17](https://github.com/CyberSphinxxx/Cisco-Packet-Tracer-Labs/pull/17) in [CyberSphinxxx/Cisco-Packet-Tracer-Labs](https://github.com/CyberSphinxxx/Cisco-Packet-Tracer-Labs)
 <!--END_SECTION:activity-->
 
 ---
